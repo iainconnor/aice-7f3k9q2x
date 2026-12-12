@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Engineering Course for Iain</title>
+    <link>https://iainconnor.github.io/aice-7f3k9q2x/</link>
+    <atom:link href="https://iainconnor.github.io/aice-7f3k9q2x/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private, weekday-morning audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 12 Dec 2026 14:05:25 +0000</lastBuildDate>
+    <itunes:author>AI Trainer</itunes:author>
+    <itunes:summary>A private, weekday-morning audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI Trainer</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg</url><title>AI Engineering Course for Iain</title><link>https://iainconnor.github.io/aice-7f3k9q2x/</link></image>
+    <item>
+      <title>Friday Recap, December 11</title>
+      <description>Happy Friday, Iain. Week two is done, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built. Week one was see the machine. Week two was steer the machine, and the whole point was the control surface around the model, the part the briefing said m</description>
+      <itunes:summary>Happy Friday, Iain. Week two is done, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built. Week one was see the machine. Week two was steer the machine, and the whole point was the control surface around the model, the part the briefing said m</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 21:22:05 +0000</pubDate>
+      <guid isPermaLink="false">aice-recap-2026-12-11-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/recap-2026-12-11-script.mp3" length="5143136" type="audio/mpeg"/>
+      <itunes:duration>00:07:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 11: Frontier coding tools: Claude Code, Grok Build, Codex</title>
+      <description>Last week was about steering the machine, from the agent loop through subagents, skills, harnesses, and evals. This week we choose the stack, starting with the frontier coding tools, which are Claude Code, Grok Build, and Codex. Here's the idea to hold on to. Pick two harnesses and go deep on them. </description>
+      <itunes:summary>Last week was about steering the machine, from the agent loop through subagents, skills, harnesses, and evals. This week we choose the stack, starting with the frontier coding tools, which are Claude Code, Grok Build, and Codex. Here's the idea to hold on to. Pick two harnesses and go deep on them. </itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 13:27:48 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-11-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-11-script.mp3" length="3782365" type="audio/mpeg"/>
+      <itunes:duration>00:05:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 10: Assertions and evals</title>
+      <description>All week we've been adding parts to the machine. Subagents on Monday, skills on Tuesday, and yesterday the harness that holds it all together. Today closes the loop with one uncomfortable question. How do you know any of those changes actually helped? Here's the idea to hold on to. If you can't meas</description>
+      <itunes:summary>All week we've been adding parts to the machine. Subagents on Monday, skills on Tuesday, and yesterday the harness that holds it all together. Today closes the loop with one uncomfortable question. How do you know any of those changes actually helped? Here's the idea to hold on to. If you can't meas</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-10-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-10-script.mp3" length="3881422" type="audio/mpeg"/>
+      <itunes:duration>00:05:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 9: Harnesses</title>
+      <description>For two days we've been adding parts around the model. A subagent on Monday, a skill yesterday. Today we name the thing all of those parts plug into. It's called the harness, and here is the one idea to hold on to. The harness is everything you control. The model is one component inside it. Let's ma</description>
+      <itunes:summary>For two days we've been adding parts around the model. A subagent on Monday, a skill yesterday. Today we name the thing all of those parts plug into. It's called the harness, and here is the one idea to hold on to. The harness is everything you control. The model is one component inside it. Let's ma</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 13:28:05 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-09-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-09-script.mp3" length="3653529" type="audio/mpeg"/>
+      <itunes:duration>00:05:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 8: Skills</title>
+      <description>Yesterday we hired the intern. Today we write the field manual they pull off the shelf. Here is the one idea to hold on to. A skill is a team procedure the agent loads only when it's relevant. Your process, on demand, instead of stuffed into every prompt. Let's start with what a skill physically is,</description>
+      <itunes:summary>Yesterday we hired the intern. Today we write the field manual they pull off the shelf. Here is the one idea to hold on to. A skill is a team procedure the agent loads only when it's relevant. Your process, on demand, instead of stuffed into every prompt. Let's start with what a skill physically is,</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 13:25:00 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-08-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-08-script.mp3" length="3577670" type="audio/mpeg"/>
+      <itunes:duration>00:04:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 7: Subagents</title>
+      <description>Friday was about the loop: observe, decide, act, check. Today is about what happens when one loop has too much on its plate. The answer is a subagent, and the one idea to hold on to is this. A subagent is a way to keep the main desk clean, and to spend cheap money on legwork and expensive money on j</description>
+      <itunes:summary>Friday was about the loop: observe, decide, act, check. Today is about what happens when one loop has too much on its plate. The answer is a subagent, and the one idea to hold on to is this. A subagent is a way to keep the main desk clean, and to spend cheap money on legwork and expensive money on j</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 13:27:06 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-07-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-07-script.mp3" length="3006215" type="audio/mpeg"/>
+      <itunes:duration>00:04:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Friday Recap, December 4</title>
+      <description>Happy Friday, Iain. This is your first weekly recap, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built this week. Week one was called see the machine, and the whole point was to get a clear picture of what the model can actually see, and wha</description>
+      <itunes:summary>Happy Friday, Iain. This is your first weekly recap, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built this week. Week one was called see the machine, and the whole point was to get a clear picture of what the model can actually see, and wha</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 21:23:22 +0000</pubDate>
+      <guid isPermaLink="false">aice-recap-2026-12-04-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/recap-2026-12-04-script.mp3" length="5391404" type="audio/mpeg"/>
+      <itunes:duration>00:07:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 6: Agents, workflows, and the loop</title>
+      <description>Last week was about what the model can see and what it can touch. This week is about steering it. And today starts with one idea worth holding on to. An agent's reliability comes from what its loop can observe and check, not from hoping the model tries harder. Let's start with a distinction that cle</description>
+      <itunes:summary>Last week was about what the model can see and what it can touch. This week is about steering it. And today starts with one idea worth holding on to. An agent's reliability comes from what its loop can observe and check, not from hoping the model tries harder. Let's start with a distinction that cle</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 13:26:50 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-06-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-06-script.mp3" length="3563250" type="audio/mpeg"/>
+      <itunes:duration>00:04:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 5: Tools and MCP</title>
+      <description>For four lessons we have been talking about what the model can see. Today is about what it can do. Here is the one idea to hold on to. Tools turn a text model into an agent, and MCP is the shared plug that lets those tools travel between Claude Code, Cursor, Codex, and OpenCode. The catch is that ev</description>
+      <itunes:summary>For four lessons we have been talking about what the model can see. Today is about what it can do. Here is the one idea to hold on to. Tools turn a text model into an agent, and MCP is the shared plug that lets those tools travel between Claude Code, Cursor, Codex, and OpenCode. The catch is that ev</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 13:26:48 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-05-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-05-script.mp3" length="3623750" type="audio/mpeg"/>
+      <itunes:duration>00:05:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 4: Context engineering</title>
+      <description>Yesterday was about the ticket, meaning how you brief the model on one task. Today we zoom out to everything else that lands on the desk around that ticket. Anthropic has a name for this. They call it context engineering, and they describe it as the natural next step after prompt engineering. Here i</description>
+      <itunes:summary>Yesterday was about the ticket, meaning how you brief the model on one task. Today we zoom out to everything else that lands on the desk around that ticket. Anthropic has a name for this. They call it context engineering, and they describe it as the natural next step after prompt engineering. Here i</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 13:28:09 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-04-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-04-script.mp3" length="3807756" type="audio/mpeg"/>
+      <itunes:duration>00:05:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 3: Prompting that actually moves the needle</title>
+      <description>Last week we spent two lessons on the desk. The model is a contractor who can only see what is on the desk, and the desk is a scarce budget. Today we stop talking about the desk and start talking about the ticket. Here is the one idea to hold on to. Most of the gain in prompting comes from being pre</description>
+      <itunes:summary>Last week we spent two lessons on the desk. The model is a contractor who can only see what is on the desk, and the desk is a scarce budget. Today we stop talking about the desk and start talking about the ticket. Here is the one idea to hold on to. Most of the gain in prompting comes from being pre</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 13:31:50 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-03-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-03-script.mp3" length="3985493" type="audio/mpeg"/>
+      <itunes:duration>00:05:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

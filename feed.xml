@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Engineering Course for Iain</title>
+    <link>https://iainconnor.github.io/aice-7f3k9q2x/</link>
+    <atom:link href="https://iainconnor.github.io/aice-7f3k9q2x/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private, Monday, Wednesday and Friday audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 23 Dec 2026 13:43:18 +0000</lastBuildDate>
+    <itunes:author>AI Trainer</itunes:author>
+    <itunes:summary>A private, Monday, Wednesday and Friday audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI Trainer</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg</url><title>AI Engineering Course for Iain</title><link>https://iainconnor.github.io/aice-7f3k9q2x/</link></image>
+    <item>
+      <title>Lesson 16: From personal setup to team defaults</title>
+      <description>Welcome to Week four, where we turn personal AI fluency into team leverage. Up to now, we have tuned your own workflow and sorted out your stack of harnesses, plugins, and control planes. Today is about the moment a small engineering team stops getting scattered individual wins and starts compoundin</description>
+      <itunes:summary>Welcome to Week four, where we turn personal AI fluency into team leverage. Up to now, we have tuned your own workflow and sorted out your stack of harnesses, plugins, and control planes. Today is about the moment a small engineering team stops getting scattered individual wins and starts compoundin</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 13:43:18 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-16-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-16-script.mp3" length="3754153" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 15: Eight agent tools, compared</title>
+      <description>If you open Hacker News or X right now, it feels like eight new coding agent tools drop every week, and everyone argues about them as if they all compete for the exact same slot. Today we are going to put eight of those tools side by side, the five you asked about earlier plus T3 Code, Orca, and her</description>
+      <itunes:summary>If you open Hacker News or X right now, it feels like eight new coding agent tools drop every week, and everyone argues about them as if they all compete for the exact same slot. Today we are going to put eight of those tools side by side, the five you asked about earlier plus T3 Code, Orca, and her</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 13:38:49 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-15-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-15-script.mp3" length="4537513" type="audio/mpeg"/>
+      <itunes:duration>00:06:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Friday Recap, December 18</title>
+      <description>Happy Friday, Iain. That wraps up week three, choose the stack, and our first week on the new Monday, Wednesday, Friday rhythm. Let's zoom out for a few minutes and connect the four lessons from last Friday through this morning. Last Friday, lesson eleven opened the week with frontier coding tools: </description>
+      <itunes:summary>Happy Friday, Iain. That wraps up week three, choose the stack, and our first week on the new Monday, Wednesday, Friday rhythm. Let's zoom out for a few minutes and connect the four lessons from last Friday through this morning. Last Friday, lesson eleven opened the week with frontier coding tools: </itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 21:20:58 +0000</pubDate>
+      <guid isPermaLink="false">aice-recap-2026-12-18-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/recap-2026-12-18-script.mp3" length="4689232" type="audio/mpeg"/>
+      <itunes:duration>00:06:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 14: Routing and self-hosting: OpenCode, OpenRouter, Ollama, LiteLLM, vLLM</title>
+      <description>On Wednesday we looked at open models like Qwen, DeepSeek, and Kimi, and we landed on a simple split: self host the small ones, rent hosted endpoints for the huge ones. Today is the wiring diagram that makes that real. Five tools come up in almost every conversation about model routing and self host</description>
+      <itunes:summary>On Wednesday we looked at open models like Qwen, DeepSeek, and Kimi, and we landed on a simple split: self host the small ones, rent hosted endpoints for the huge ones. Today is the wiring diagram that makes that real. Five tools come up in almost every conversation about model routing and self host</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 13:43:07 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-14-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-14-script.mp3" length="4031573" type="audio/mpeg"/>
+      <itunes:duration>00:05:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 13: Open and self-hosted models: Kimi, DeepSeek, Qwen</title>
+      <description>On Monday we said the big gain is in the workflow, not the model name. Today we test that idea from the other side, with open models. The headline is this. Open models are now close enough on coding work that they deserve a bake off on your own tasks. But open weights are not the same thing as free,</description>
+      <itunes:summary>On Monday we said the big gain is in the workflow, not the model name. Today we test that idea from the other side, with open models. The headline is this. Open models are now close enough on coding work that they deserve a bake off on your own tasks. But open weights are not the same thing as free,</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:41:25 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-13-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-13-script.mp3" length="3355733" type="audio/mpeg"/>
+      <itunes:duration>00:04:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 12: Using those tools well</title>
+      <description>On Friday we picked the tools. You go deep on two harnesses, you default to a mid tier model, and you escalate when it fails. Today is about how to use them well, and the headline is simple. The big gain is in the workflow, not in the model name. Plan, constrain, review. Think about how you'd treat </description>
+      <itunes:summary>On Friday we picked the tools. You go deep on two harnesses, you default to a mid tier model, and you escalate when it fails. Today is about how to use them well, and the headline is simple. The big gain is in the workflow, not in the model name. Plan, constrain, review. Think about how you'd treat </itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 13:46:06 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-12-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-12-script.mp3" length="3493033" type="audio/mpeg"/>
+      <itunes:duration>00:04:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Friday Recap, December 11</title>
+      <description>Happy Friday, Iain. Week two is done, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built. Week one was see the machine. Week two was steer the machine, and the whole point was the control surface around the model, the part the briefing said m</description>
+      <itunes:summary>Happy Friday, Iain. Week two is done, so let's take a few minutes to step back from the individual lessons and look at the shape of what you built. Week one was see the machine. Week two was steer the machine, and the whole point was the control surface around the model, the part the briefing said m</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 21:22:05 +0000</pubDate>
+      <guid isPermaLink="false">aice-recap-2026-12-11-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/recap-2026-12-11-script.mp3" length="5143136" type="audio/mpeg"/>
+      <itunes:duration>00:07:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 11: Frontier coding tools: Claude Code, Grok Build, Codex</title>
+      <description>Last week was about steering the machine, from the agent loop through subagents, skills, harnesses, and evals. This week we choose the stack, starting with the frontier coding tools, which are Claude Code, Grok Build, and Codex. Here's the idea to hold on to. Pick two harnesses and go deep on them. </description>
+      <itunes:summary>Last week was about steering the machine, from the agent loop through subagents, skills, harnesses, and evals. This week we choose the stack, starting with the frontier coding tools, which are Claude Code, Grok Build, and Codex. Here's the idea to hold on to. Pick two harnesses and go deep on them. </itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 13:27:48 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-11-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-11-script.mp3" length="3782365" type="audio/mpeg"/>
+      <itunes:duration>00:05:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 10: Assertions and evals</title>
+      <description>All week we've been adding parts to the machine. Subagents on Monday, skills on Tuesday, and yesterday the harness that holds it all together. Today closes the loop with one uncomfortable question. How do you know any of those changes actually helped? Here's the idea to hold on to. If you can't meas</description>
+      <itunes:summary>All week we've been adding parts to the machine. Subagents on Monday, skills on Tuesday, and yesterday the harness that holds it all together. Today closes the loop with one uncomfortable question. How do you know any of those changes actually helped? Here's the idea to hold on to. If you can't meas</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-10-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-10-script.mp3" length="3881422" type="audio/mpeg"/>
+      <itunes:duration>00:05:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

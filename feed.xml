@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Engineering Course for Iain</title>
+    <link>https://iainconnor.github.io/aice-7f3k9q2x/</link>
+    <atom:link href="https://iainconnor.github.io/aice-7f3k9q2x/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A private, Monday, Wednesday and Friday audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 30 Dec 2026 13:38:50 +0000</lastBuildDate>
+    <itunes:author>AI Trainer</itunes:author>
+    <itunes:summary>A private, Monday, Wednesday and Friday audio course on AI engineering for a startup CTO: models, agents, harnesses, open weights, and the path to a dark factory.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>AI Trainer</itunes:name></itunes:owner>
+    <itunes:image href="https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg"/>
+    <image><url>https://iainconnor.github.io/aice-7f3k9q2x/cover.jpg</url><title>AI Engineering Course for Iain</title><link>https://iainconnor.github.io/aice-7f3k9q2x/</link></image>
+    <item>
+      <title>Lesson 18: Verification agents cannot cheat</title>
+      <description>Last time we landed on the idea that once agents write code faster than you can review it, verification becomes the scarce resource. Today is about making that verification trustworthy. And the core idea is simple. Tests written by the same agent that writes the code only help if the agent cannot se</description>
+      <itunes:summary>Last time we landed on the idea that once agents write code faster than you can review it, verification becomes the scarce resource. Today is about making that verification trustworthy. And the core idea is simple. Tests written by the same agent that writes the code only help if the agent cannot se</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 13:38:50 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-18-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-18-script.mp3" length="2862959" type="audio/mpeg"/>
+      <itunes:duration>00:03:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 17: Parallel agents, review, and on-call</title>
+      <description>Today we hit the point where the whole game changes. Once you can run several agents at the same time, typing stops being the constraint. The scarce resource becomes attention and verification. Put simply, the question is no longer how fast can we write code, it's how fast can we trust it. Here's th</description>
+      <itunes:summary>Today we hit the point where the whole game changes. Once you can run several agents at the same time, typing stops being the constraint. The scarce resource becomes attention and verification. Put simply, the question is no longer how fast can we write code, it's how fast can we trust it. Here's th</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 13:45:58 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-17-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-17-script.mp3" length="3008723" type="audio/mpeg"/>
+      <itunes:duration>00:04:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 16: From personal setup to team defaults</title>
+      <description>Welcome to Week four, where we turn personal AI fluency into team leverage. Up to now, we have tuned your own workflow and sorted out your stack of harnesses, plugins, and control planes. Today is about the moment a small engineering team stops getting scattered individual wins and starts compoundin</description>
+      <itunes:summary>Welcome to Week four, where we turn personal AI fluency into team leverage. Up to now, we have tuned your own workflow and sorted out your stack of harnesses, plugins, and control planes. Today is about the moment a small engineering team stops getting scattered individual wins and starts compoundin</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 13:43:18 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-16-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-16-script.mp3" length="3754153" type="audio/mpeg"/>
+      <itunes:duration>00:05:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 15: Eight agent tools, compared</title>
+      <description>If you open Hacker News or X right now, it feels like eight new coding agent tools drop every week, and everyone argues about them as if they all compete for the exact same slot. Today we are going to put eight of those tools side by side, the five you asked about earlier plus T3 Code, Orca, and her</description>
+      <itunes:summary>If you open Hacker News or X right now, it feels like eight new coding agent tools drop every week, and everyone argues about them as if they all compete for the exact same slot. Today we are going to put eight of those tools side by side, the five you asked about earlier plus T3 Code, Orca, and her</itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 13:38:49 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-15-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-15-script.mp3" length="4537513" type="audio/mpeg"/>
+      <itunes:duration>00:06:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Friday Recap, December 18</title>
+      <description>Happy Friday, Iain. That wraps up week three, choose the stack, and our first week on the new Monday, Wednesday, Friday rhythm. Let's zoom out for a few minutes and connect the four lessons from last Friday through this morning. Last Friday, lesson eleven opened the week with frontier coding tools: </description>
+      <itunes:summary>Happy Friday, Iain. That wraps up week three, choose the stack, and our first week on the new Monday, Wednesday, Friday rhythm. Let's zoom out for a few minutes and connect the four lessons from last Friday through this morning. Last Friday, lesson eleven opened the week with frontier coding tools: </itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 21:20:58 +0000</pubDate>
+      <guid isPermaLink="false">aice-recap-2026-12-18-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/recap-2026-12-18-script.mp3" length="4689232" type="audio/mpeg"/>
+      <itunes:duration>00:06:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 14: Routing and self-hosting: OpenCode, OpenRouter, Ollama, LiteLLM, vLLM</title>
+      <description>On Wednesday we looked at open models like Qwen, DeepSeek, and Kimi, and we landed on a simple split: self host the small ones, rent hosted endpoints for the huge ones. Today is the wiring diagram that makes that real. Five tools come up in almost every conversation about model routing and self host</description>
+      <itunes:summary>On Wednesday we looked at open models like Qwen, DeepSeek, and Kimi, and we landed on a simple split: self host the small ones, rent hosted endpoints for the huge ones. Today is the wiring diagram that makes that real. Five tools come up in almost every conversation about model routing and self host</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 13:43:07 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-14-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-14-script.mp3" length="4031573" type="audio/mpeg"/>
+      <itunes:duration>00:05:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lesson 13: Open and self-hosted models: Kimi, DeepSeek, Qwen</title>
+      <description>On Monday we said the big gain is in the workflow, not the model name. Today we test that idea from the other side, with open models. The headline is this. Open models are now close enough on coding work that they deserve a bake off on your own tasks. But open weights are not the same thing as free,</description>
+      <itunes:summary>On Monday we said the big gain is in the workflow, not the model name. Today we test that idea from the other side, with open models. The headline is this. Open models are now close enough on coding work that they deserve a bake off on your own tasks. But open weights are not the same thing as free,</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:41:25 +0000</pubDate>
+      <guid isPermaLink="false">aice-lesson-13-script</guid>
+      <enclosure url="https://iainconnor.github.io/aice-7f3k9q2x/episodes/lesson-13-script.mp3" length="3355733" type="audio/mpeg"/>
+      <itunes:duration>00:04:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
